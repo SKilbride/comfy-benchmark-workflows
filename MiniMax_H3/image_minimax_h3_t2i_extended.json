@@ -1281,48 +1281,6 @@
             }
           },
           {
-            "id": 39,
-            "type": "LTXVSeparateAVLatent",
-            "pos": [
-              1890,
-              600
-            ],
-            "size": [
-              340,
-              60
-            ],
-            "flags": {},
-            "order": 10,
-            "mode": 0,
-            "inputs": [
-              {
-                "localized_name": "av_latent",
-                "name": "av_latent",
-                "type": "LATENT",
-                "link": 72
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "video_latent",
-                "name": "video_latent",
-                "type": "LATENT",
-                "links": [
-                  90
-                ]
-              },
-              {
-                "localized_name": "audio_latent",
-                "name": "audio_latent",
-                "type": "LATENT",
-                "links": []
-              }
-            ],
-            "properties": {
-              "Node name for S&R": "LTXVSeparateAVLatent"
-            }
-          },
-          {
             "id": 10,
             "type": "VAEDecode",
             "pos": [
@@ -1343,7 +1301,7 @@
                 "localized_name": "samples",
                 "name": "samples",
                 "type": "LATENT",
-                "link": 90
+                "link": 72
               },
               {
                 "localized_name": "vae",
@@ -1539,14 +1497,6 @@
           {
             "id": 72,
             "origin_id": 14,
-            "origin_slot": 0,
-            "target_id": 39,
-            "target_slot": 0,
-            "type": "LATENT"
-          },
-          {
-            "id": 90,
-            "origin_id": 39,
             "origin_slot": 0,
             "target_id": 10,
             "target_slot": 0,
