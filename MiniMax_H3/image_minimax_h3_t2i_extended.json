@@ -564,6 +564,24 @@
                   "hash": "ac746a2e41628ab25afd44d2b22a7fab8d7e66cd07a01bf89ed9d74b0d3f0c35",
                   "hash_type": "sha256",
                   "field": "unet_name"
+                },
+                {
+                  "name": "minimax_h3_image_nvfp4_w4a16.safetensors",
+                  "model_precision": "NVFP4",
+                  "tags": [
+                    "W4A16_NVFP4"
+                  ],
+                  "directory": "diffusion_models",
+                  "field": "unet_name"
+                },
+                {
+                  "name": "minimax_h3_image_nvfp4_exploratory_fc1_consistent6.safetensors",
+                  "model_precision": "NVFP4",
+                  "tags": [
+                    "W4A4_NVFP4"
+                  ],
+                  "directory": "diffusion_models",
+                  "field": "unet_name"
                 }
               ]
             },
@@ -742,7 +760,9 @@
                   "directory": "text_encoders",
                   "model_precision": "NVFP4",
                   "tags": [
-                    "W6A8"
+                    "W6A8",
+                    "W4A4_NVFP4",
+                    "W4A16_NVFP4"
                   ],
                   "hash": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
                   "hash_type": "sha256"
@@ -1645,6 +1665,8 @@
       "available_tags": [
         "FP16",
         "INT8_CONVROT",
+        "W4A16_NVFP4",
+        "W4A4_NVFP4",
         "W6A8"
       ]
     }
