@@ -903,7 +903,7 @@
                   "directory": "diffusion_models",
                   "model_precision": "INT8",
                   "tags": [
-                    "INT8_CONV_ROT"
+                    "INT8_CONVROT"
                   ],
                   "hash": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
                   "hash_type": "sha256"
@@ -2372,7 +2372,6 @@
         "FP16",
         "FP8",
         "INT8_CONVROT",
-        "INT8_CONV_ROT",
         "NVFP4"
       ]
     }
