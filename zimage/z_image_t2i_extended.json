@@ -757,18 +757,6 @@
                   "hash": "72450b19758172c5a7273cf7de729d1c17e7f434a104a00167624cba94f68f15",
                   "hash_type": "sha256",
                   "field": "clip_name"
-                },
-                {
-                  "name": "qwen_3_4b_fp4_mixed.safetensors",
-                  "model_precision": "NVFP4",
-                  "tags": [
-                    "NVFP4"
-                  ],
-                  "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/text_encoders/qwen_3_4b_fp4_mixed.safetensors",
-                  "directory": "text_encoders",
-                  "hash": "7ca32dcf07dfe7692945d80fff86e3a74cb83c6206b9b223ac6836b939bb85d6",
-                  "hash_type": "sha256",
-                  "field": "clip_name"
                 }
               ],
               "enableTabs": false,
@@ -949,26 +937,14 @@
                   "hash_type": "sha256"
                 },
                 {
-                  "name": "z_image_turbo_bf16.safetensors",
+                  "name": "z_image_bf16.safetensors",
                   "model_precision": "BF16",
                   "tags": [
                     "FP16"
                   ],
-                  "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Z-Image/resolve/main/split_files/diffusion_models/z_image_bf16.safetensors",
                   "directory": "diffusion_models",
-                  "hash": "2407613050b809ffdff18a4ac99af83ea6b95443ecebdf80e064a79c825574a6",
-                  "hash_type": "sha256",
-                  "field": "unet_name"
-                },
-                {
-                  "name": "z_image_turbo_nvfp4.safetensors",
-                  "model_precision": "NVFP4",
-                  "tags": [
-                    "NVFP4"
-                  ],
-                  "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors",
-                  "directory": "diffusion_models",
-                  "hash": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+                  "hash": "996a67d3ff666946b1c25cbc16d1b1918b6cc0ac166309e23fe3b3d830263dee",
                   "hash_type": "sha256",
                   "field": "unet_name"
                 }
@@ -1437,8 +1413,7 @@
       "available_tags": [
         "FP16",
         "FP8",
-        "INT8_CONVROT",
-        "NVFP4"
+        "INT8_CONVROT"
       ]
     }
   },
