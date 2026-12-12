@@ -750,7 +750,7 @@
                   "name": "qwen_3_4b_fp8_mixed.safetensors",
                   "model_precision": "FP8",
                   "tags": [
-                    "FP8"
+                    "INT8_CONVROT"
                   ],
                   "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors",
                   "directory": "text_encoders",
@@ -1412,7 +1412,6 @@
     "workflow_model_studio": {
       "available_tags": [
         "FP16",
-        "FP8",
         "INT8_CONVROT"
       ]
     }
